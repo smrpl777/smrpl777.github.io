@@ -13,6 +13,31 @@
 
   var projects = [
     {
+      id: 'zendmv',
+      category: 'AI-Assisted Design · Interaction Design · Figma Make',
+      categoryColor: '#5c7a5a',
+      blockColor: '#97B094',
+      rotate: 'rotate(0.8deg)',
+      title: 'Zen DMV',
+      cardCopy: 'What if a government service started from calm instead of convention? I used Figma Make and AI prototyping to find out.',
+      stat: null,
+      displayTitle: '01 — Zen DMV',
+      titleWeight: 500,
+      titleSize: '30px',
+      washColor: 'rgba(151,176,148,0.35)',
+      fullWidth: true,
+      mockupUrl: 'https://count-pitch-70585443.figma.site',
+      leftBlocks: [
+        { label: 'The Challenge', text: 'DMV experiences are a universal stress point. What if a government service started from calm instead of convention?' },
+        { label: 'What I Did', text: 'Using Figma Make and AI-assisted prototyping, I designed a quieter, more intuitive DMV interface — informed by cognitive load theory and biophilic design principles.', tags: ['AI-assisted prototyping', 'Biophilic design', 'Multilingual UX', 'Cognitive load reduction', 'Figma Make'] }
+      ],
+      rightBlocks: [
+        { label: 'Design Principles', isText: true, text: 'Show only what the user needs right now. Use visual hierarchy instead of written instructions wherever possible. Treat waiting as a designed moment, not dead time.' },
+        { label: 'Frameworks Used', isText: true, text: '', tags: ['Progressive Disclosure', 'Plain Language Design', 'Accessibility-first', 'AI-Assisted Iteration'] }
+      ],
+      extraLink: { label: 'View prototype →', url: 'https://count-pitch-70585443.figma.site' }
+    },
+    {
       id: 'infosys',
       category: 'Insurance UX · Unified Navigation · Infosys Helix',
       categoryColor: '#4a7ba7',
@@ -21,11 +46,10 @@
       title: 'Insurance Claims',
       cardCopy: 'Users had access to dozens of capabilities but no single place to see them — or find the one record they needed. Claims got lost in navigation before anyone got to solve them.',
       stat: null,
-      displayTitle: '01 — Infosys Helix',
+      displayTitle: '02 — Infosys Helix',
       titleWeight: 500,
       titleSize: '30px',
       washColor: 'rgba(91,143,196,0.3)',
-      fullWidth: true,
       leftBlocks: [
         { label: 'The Problem', text: 'Enterprise insurance claims portal had proliferated into dozens of disconnected tools and views. Users navigated by muscle memory and institutional knowledge rather than clear information architecture.' },
         { label: 'What I Did', text: 'I led information architecture audits, conducted user testing across different user personas, and designed a unified navigation system that brought all claims capabilities into one coherent experience.', tags: ['Information Architecture', 'User Testing', 'Enterprise Systems', 'Navigation Design'] }
@@ -44,7 +68,7 @@
       title: 'Meetup App',
       cardCopy: 'Helping strangers find each other in a crowd across language barriers.',
       stat: '↑ 2.8× event RSVPs',
-      displayTitle: '02 — Circles Meetup App',
+      displayTitle: '03 — Circles Meetup App',
       titleWeight: 500,
       titleSize: '30px',
       washColor: 'rgba(151,176,148,0.35)',
@@ -60,50 +84,29 @@
       ]
     },
     {
-      id: 'portal',
-      category: 'Job Portal UX · Cognitive Mapping · YUJ Designs',
+      id: 'mustardhill',
+      category: 'Brand Redesign · E-commerce · Physical Design',
       categoryColor: '#a5842e',
       blockColor: '#E0BE6E',
       rotate: 'rotate(0.6deg)',
-      title: 'Broken Portal',
-      cardCopy: "Drop-offs were visible. The reasons weren't. No one had sat with users to find out what was actually happening.",
+      title: 'Mustard Hill',
+      cardCopy: 'From an Instagram page to an online store where people can buy.',
+      thesis: 'I improved the shopping experience by bringing Mustard Hill’s information together in one place.',
       stat: null,
-      displayTitle: '03 — Fixing a Broken Portal',
+      displayTitle: '04 — Mustard Hill',
       titleWeight: 500,
       titleSize: '30px',
       washColor: 'rgba(224,190,110,0.35)',
       leftBlocks: [
-        { label: 'The Problem', text: "A job portal was losing people mid-flow. The drop-offs were visible. What was causing them wasn't. No one had sat with users to find out." },
-        { label: 'What I Did', text: "Under the mentorship of Prasad Bartakke at YUJ Designs, I audited comparable portals and ran open-ended interviews with users who'd hit friction firsthand. Cognitive load mapping showed where the interface was asking too much at once.", tags: ['Competitive benchmarking', 'Open-ended interviews', 'Cognitive load mapping', 'Accessibility audit'] }
+        { label: 'The Venture', text: 'Mustard Hill is my Indian jewelry business and my way into designing for the physical world.' },
+        { label: 'Before', text: 'The brand lived on Instagram. People could see the jewelry, but there was no online store to buy it from.', image: 'assets/mustard-hill-before.jpg', alt: 'The earlier Mustard Hill circular monogram logo on Instagram' },
+        { label: 'What I Did', text: 'I led the brand redesign and launched an online store on Square, so customers could buy online for the first time.' }
       ],
       rightBlocks: [
-        { label: 'What We Found', isText: true, text: "Users weren't confused by the steps. They didn't see themselves in the assumptions the design made about them." },
-        { label: 'Key Insight', isText: true, text: "The cognitive load wasn't in the number of steps — it was in the mismatch between the system's assumptions and the user's lived experience. Simplification alone wouldn't have solved it. Reframing the entry points did." },
-        { label: 'Frameworks Used', isText: true, text: '', tags: ['Heuristic Evaluation', 'Think-Aloud Protocol', 'Task Analysis', 'Affinity Mapping'] }
-      ]
-    },
-    {
-      id: 'zendmv',
-      category: 'AI-Assisted Design · Interaction Design · Figma Make',
-      categoryColor: '#5c7a5a',
-      blockColor: '#97B094',
-      rotate: 'rotate(0.8deg)',
-      title: 'Zen DMV',
-      cardCopy: 'What if a government service started from calm instead of convention? I used Figma Make and AI prototyping to find out.',
-      stat: null,
-      displayTitle: '04 — Zen DMV',
-      titleWeight: 500,
-      titleSize: '30px',
-      washColor: 'rgba(151,176,148,0.35)',
-      leftBlocks: [
-        { label: 'The Challenge', text: 'DMV experiences are a universal stress point. What if a government service started from calm instead of convention?' },
-        { label: 'What I Did', text: 'Using Figma Make and AI-assisted prototyping, I designed a quieter, more intuitive DMV interface — informed by cognitive load theory and biophilic design principles.', tags: ['AI-assisted prototyping', 'Biophilic design', 'Multilingual UX', 'Cognitive load reduction', 'Figma Make'] }
+        { label: 'The Design', isText: true, text: 'A handwritten logo and headings carry a personal, handmade feel. Deep navy sets off the gold, and natural-light photos show pieces in hand and on the wrist.' },
+        { label: 'After', isText: true, text: 'Customers can now browse, see prices and stock, and check out on their own, without having to message first.', image: 'assets/mustard-hill-after.jpg', alt: 'The redesigned Mustard Hill online store home page' }
       ],
-      rightBlocks: [
-        { label: 'Design Principles', isText: true, text: 'Show only what the user needs right now. Use visual hierarchy instead of written instructions wherever possible. Treat waiting as a designed moment, not dead time.' },
-        { label: 'Frameworks Used', isText: true, text: '', tags: ['Progressive Disclosure', 'Plain Language Design', 'Accessibility-first', 'AI-Assisted Iteration'] }
-      ],
-      extraLink: { label: 'View prototype →', url: 'https://count-pitch-70585443.figma.site' }
+      extraLink: { label: 'View store →', url: 'https://mustard-hill.square.site' }
     },
     {
       id: 'nih',
@@ -210,13 +213,28 @@
         card.appendChild(el('div', 'project-card__stat', escapeHtml(p.stat)));
       }
 
-      var btn = el('button', 'project-card__btn', 'View case study →');
-      btn.type = 'button';
-      btn.addEventListener('click', function (e) { openProject(p, e.currentTarget); });
+      var btn;
+      if (p.mockupUrl) {
+        btn = el('a', 'project-card__btn', 'View mockup →');
+        btn.href = p.mockupUrl;
+        btn.target = '_blank';
+        btn.rel = 'noopener';
+      } else {
+        btn = el('button', 'project-card__btn', 'View case study →');
+        btn.type = 'button';
+        btn.addEventListener('click', function (e) { openProject(p, e.currentTarget); });
+      }
       card.appendChild(btn);
 
       wrap.appendChild(card);
-      grid.appendChild(wrap);
+      if (p.thesis) {
+        var outer = el('div', 'project-outer');
+        outer.appendChild(wrap);
+        outer.appendChild(el('p', 'project-thesis', escapeHtml(p.thesis)));
+        grid.appendChild(outer);
+      } else {
+        grid.appendChild(wrap);
+      }
     });
   }
 
@@ -336,6 +354,9 @@
 
     if (b.text) {
       html += '<p class="cs-block-text">' + escapeHtml(b.text) + '</p>';
+    }
+    if (b.image) {
+      html += '<img class="cs-block-image" src="' + escapeHtml(b.image) + '" alt="' + escapeHtml(b.alt) + '">';
     }
     if (b.tags) {
       html += '<div class="cs-tag-row">';

@@ -280,6 +280,7 @@ em { font-style: italic; color: #B0654A; }
 .project-card__copy { font-size: 14.5px; line-height: 1.7; color: #4a453b; margin: 0 0 16px; }
 .project-card__stat { font-family: 'Fraunces', serif; font-style: italic; font-size: 16px; color: #B0654A; }
 .project-card__btn {
+  display: inline-block;
   margin-top: 14px;
   background: none;
   border: none;
@@ -643,3 +644,8 @@ em { font-style: italic; color: #B0654A; }
   .cs-modal-overlay { align-items: flex-end !important; padding: 0 !important; }
   .cs-modal-container { max-width: 100% !important; width: 100% !important; border-radius: 18px 18px 0 0 !important; max-height: 92vh !important; }
 }
+
+.cs-block-image { display: block; width: 100%; height: auto; margin-top: 12px; border: 1px solid #2E2A22; border-radius: 8px; }
+.cs-block-image[src$="before.jpg"] { max-width: 184px; }
+.project-thesis { margin: 34px 0 0; font-family: 'Fraunces', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: #2E2A22; }
+.work-grid { align-items: start; }
