@@ -90,8 +90,7 @@
       blockColor: '#E0BE6E',
       rotate: 'rotate(0.6deg)',
       title: 'Mustard Hill',
-      cardCopy: 'From an Instagram page to an online store where people can buy.',
-      thesis: 'I improved the shopping experience by bringing Mustard Hill’s information together in one place.',
+      cardCopy: 'I improved the shopping experience by bringing Mustard Hill’s information together in one place.',
       stat: null,
       displayTitle: '04 — Mustard Hill',
       titleWeight: 500,
@@ -227,14 +226,7 @@
       card.appendChild(btn);
 
       wrap.appendChild(card);
-      if (p.thesis) {
-        var outer = el('div', 'project-outer');
-        outer.appendChild(wrap);
-        outer.appendChild(el('p', 'project-thesis', escapeHtml(p.thesis)));
-        grid.appendChild(outer);
-      } else {
-        grid.appendChild(wrap);
-      }
+      grid.appendChild(wrap);
     });
   }
 

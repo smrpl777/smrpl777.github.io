@@ -647,5 +647,3 @@ em { font-style: italic; color: #B0654A; }
 
 .cs-block-image { display: block; width: 100%; height: auto; margin-top: 12px; border: 1px solid #2E2A22; border-radius: 8px; }
 .cs-block-image[src$="before.jpg"] { max-width: 184px; }
-.project-thesis { margin: 34px 0 0; font-family: 'Fraunces', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: #2E2A22; }
-.work-grid { align-items: start; }
