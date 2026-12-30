@@ -135,12 +135,6 @@
     }
   ];
 
-  var methods = [
-    { numeral: 'I', title: 'Open-Ended Interviews', body: "I don't lead witnesses. I create conditions where people tell you what they actually think — not what they think you want to hear. Practiced across healthcare, tech, and social contexts." },
-    { numeral: 'II', title: 'Participatory Design', body: "The best insights come when users are co-designers. I've used this method in live events, digital products, and field settings — adapting the format to what the context demands." },
-    { numeral: 'III', title: 'Secondary Research', body: 'Industry benchmarks, academic literature, and competitive analysis ground my research in evidence. I triangulate qualitative findings against published data to sharpen recommendations.' }
-  ];
-
   var philosophy = [
     { numeral: '01', title: 'Designing for Joy', body: 'Inspired by Ingrid Fetell Lee and biophilic principles, I believe good UX should leave people feeling better than before. Engagement metrics matter — so does delight. The two aren\'t in conflict.' },
     { numeral: '02', title: 'Avoid Cognitive Load', body: 'I studied cognitive science before I studied design. That order matters. Every insight I surface gets filtered through how people actually process information.' },
@@ -229,32 +223,16 @@
     });
   }
 
-  // ============ RENDER: METHODS ============
-
-  function renderMethods() {
-    var grid = document.getElementById('methods-grid');
-    methods.forEach(function (m) {
-      var item = el('div', 'reveal');
-      item.innerHTML =
-        '<div class="method-numeral">' + escapeHtml(m.numeral) + '</div>' +
-        '<h3 class="method-title">' + escapeHtml(m.title) + '</h3>' +
-        '<p class="method-body">' + escapeHtml(m.body) + '</p>';
-      grid.appendChild(item);
-    });
-  }
-
   // ============ RENDER: PHILOSOPHY ============
 
   function renderPhilosophy() {
     var list = document.getElementById('philosophy-list');
     philosophy.forEach(function (ph) {
-      var item = el('div', 'philosophy-item reveal');
+      var item = el('div', 'reveal');
       item.innerHTML =
-        '<div class="philosophy-item__numeral">' + escapeHtml(ph.numeral) + '</div>' +
-        '<div>' +
-          '<h3 class="philosophy-item__title">' + escapeHtml(ph.title) + '</h3>' +
-          '<p class="philosophy-item__body">' + escapeHtml(ph.body) + '</p>' +
-        '</div>';
+        '<div class="method-numeral">' + escapeHtml(ph.numeral) + '</div>' +
+        '<h3 class="method-title">' + escapeHtml(ph.title) + '</h3>' +
+        '<p class="method-body">' + escapeHtml(ph.body) + '</p>';
       list.appendChild(item);
     });
   }
@@ -491,7 +469,6 @@
 
   renderCredentials();
   renderWorkGrid();
-  renderMethods();
   renderPhilosophy();
   renderContactLinks();
 })();
