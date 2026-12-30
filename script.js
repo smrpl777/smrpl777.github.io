@@ -149,8 +149,7 @@
 
   var contactLinksBase = [
     { key: 'email', label: 'Email', display: 'smrpl777@gmail.com', value: 'smrpl777@gmail.com' },
-    { key: 'linkedin', label: 'LinkedIn', display: 'linkedin.com/in/smerapatil', value: 'https://linkedin.com/in/smerapatil' },
-    { key: 'calendly', label: 'Book a Call', display: 'calendly.com/smrpl777/30min', value: 'https://calendly.com/smrpl777/30min' }
+    { key: 'linkedin', label: 'LinkedIn', display: 'linkedin.com/in/smerapatil', value: 'https://linkedin.com/in/smerapatil' }
   ];
 
   // ============ HELPERS ============
