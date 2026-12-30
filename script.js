@@ -17,7 +17,7 @@
       category: 'AI-Assisted Design · Interaction Design · Figma Make',
       categoryColor: '#5c7a5a',
       blockColor: '#97B094',
-      rotate: 'rotate(0.8deg)',
+      rotate: 'rotate(0.2deg)',
       title: 'Zen DMV',
       cardCopy: 'What if a government service started from calm instead of convention? I used Figma Make and AI prototyping to find out.',
       stat: null,
